@@ -17,6 +17,8 @@
 
 ## Publicação
 - GitHub: https://github.com/kaaiquemorais/Ultra (branch main).
-- Netlify: projeto `ultra-avyxyva` (publica só a pasta `site/`, ver `netlify.toml`).
+- Netlify: projeto `ultra-avyxyva` (ID 7002b7c8-7d56-4e3b-9933-ace4b0c49ed8), https://ultra-avyxyva.netlify.app
+  Publica só a pasta `site/` (ver `netlify.toml`). Pasta já ligada (`.netlify/state.json`).
+  GitHub NÃO está ligado ao Netlify: push não publica nada.
   Publicar: `netlify deploy --prod --dir site --site ultra-avyxyva`.
   **Só quando o Kaique pedir.**
